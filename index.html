@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contador de Caracteres y Palabras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <h1>Contador de Caracteres y Palabras</h1>
+      <p class="lead">Escribe o pega texto y obtén métricas en tiempo real.</p>
+    </header>
+
+    <section class="panel">
+      <textarea id="text-input" class="text-area" placeholder="Pega o escribe tu texto aquí..."></textarea>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-label">Caracteres (con espacios)</div>
+          <div class="metric-value" id="char-with-space">0</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Caracteres (sin espacios)</div>
+          <div class="metric-value" id="char-without-space">0</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Palabras</div>
+          <div class="metric-value" id="word-count">0</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Líneas</div>
+          <div class="metric-value" id="line-count">0</div>
+        </div>
+      </div>
+
+      <button id="clear-btn" class="btn btn-secondary">Limpiar</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
